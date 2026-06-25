@@ -1,0 +1,14 @@
+asgiref==3.11.1
+distlib==0.4.0
+Django==5.2.12
+django-cors-headers==4.9.0
+djangorestframework==3.17.1
+filelock==3.25.2
+gunicorn==26.0.0
+packaging==26.2
+platformdirs==4.9.4
+python-discovery==1.2.1
+sqlparse==0.5.5
+tzdata==2026.1
+virtualenv==21.2.0
+whitenoise==6.12.0
