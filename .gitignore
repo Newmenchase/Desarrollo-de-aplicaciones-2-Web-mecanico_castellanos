@@ -1,6 +1,17 @@
+# Entornos virtuales
+.venv/
 venv/
+
+# Caché de Python
 __pycache__/
-migrations/
 *.pyc
+
+# Base de datos local
 db.sqlite3
+
+# Variables de entorno
 .env
+
+# Configuración del editor
+.vscode/
+.idea/
